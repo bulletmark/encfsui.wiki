@@ -1,0 +1,13 @@
+h2. encfsui screen shots
+
+Pressing on the desktop shortcut will output this prompt:
+
+!http://markb.dreamhosters.com/encfsui/mount.jpeg!
+
+Error dialog, e.g. if you enter an invalid password:
+
+!http://markb.dreamhosters.com/encfsui/error.jpeg!
+
+After the directory is mounted, then pressing on the desktop shortcut will output the following prompt:
+
+!http://markb.dreamhosters.com/encfsui/mounted.jpeg!
