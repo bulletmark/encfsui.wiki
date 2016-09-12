@@ -1,4 +1,4 @@
-h2. encfsui screen shots
+h2. encfsui screenshots
 
 Pressing on the desktop shortcut will output this prompt:
 
